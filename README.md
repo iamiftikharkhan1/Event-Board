@@ -187,8 +187,7 @@ EventBoard/
 
 ## Author
 
-**[Your Name]**  
-**[Your Roll or Student ID]**  
-**[Course Name]**  
+**Ifikhar Mohammad Khan**  
+**2320425**  
 *Department of [Department Name], [Institution Name]*  
 **Year:** 2026
