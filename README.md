@@ -189,5 +189,5 @@ EventBoard/
 
 **Ifikhar Mohammad Khan**  
 **2320425**  
-*Department of [Department Name], [Institution Name]*  
+*University of Brahmanbaria*  
 **Year:** 2026
