@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation" app:startDestination="@id/loginFragment">
+    <fragment android:id="@+id/loginFragment" android:name="com.eventboard.app.ui.LoginFragment" android:label="Sign in">
+        <action android:id="@+id/action_loginFragment_to_registerFragment" app:destination="@id/registerFragment" />
+    </fragment>
+    <fragment android:id="@+id/registerFragment" android:name="com.eventboard.app.ui.RegisterFragment" android:label="Create account" />
+    <fragment android:id="@+id/feedFragment" android:name="com.eventboard.app.ui.FeedFragment" android:label="Event Board" />
+    <fragment android:id="@+id/createEventFragment" android:name="com.eventboard.app.ui.CreateEventFragment" android:label="Add event" />
+    <fragment android:id="@+id/myEventsFragment" android:name="com.eventboard.app.ui.MyEventsFragment" android:label="My events" />
+    <fragment android:id="@+id/changePasswordFragment" android:name="com.eventboard.app.ui.ChangePasswordFragment" android:label="Change password" />
+</navigation>

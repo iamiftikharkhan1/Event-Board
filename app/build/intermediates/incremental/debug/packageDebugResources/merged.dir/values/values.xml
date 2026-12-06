@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="event_cream">#F5F9FF</color>
+    <color name="event_error">#0D47A1</color>
+    <color name="event_primary">#1565C0</color>
+    <color name="event_primary_dark">#0D47A1</color>
+    <color name="event_secondary">#2196F3</color>
+    <color name="event_surface">#FFFFFF</color>
+    <color name="event_text">#000000</color>
+    <string name="app_name">Event Board</string>
+    <string name="by_user_on_date">%1$s · %2$s</string>
+    <string name="category_format">Category: %1$s</string>
+    <string name="email">Email address</string>
+    <string name="event_date_format">When: %1$s</string>
+    <string name="gcm_defaultSenderId" translatable="false">656747058116</string>
+    <string name="google_api_key" translatable="false">AIzaSyAo6cwFb9pyl7lUSUjHV4nKBdiVu2bs8O8</string>
+    <string name="google_app_id" translatable="false">1:656747058116:android:6da9757f2ccc3ca7f28a91</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAo6cwFb9pyl7lUSUjHV4nKBdiVu2bs8O8</string>
+    <string name="google_storage_bucket" translatable="false">event-board-57465.firebasestorage.app</string>
+    <string name="just_now">Just now</string>
+    <string name="project_id" translatable="false">event-board-57465</string>
+    <string name="request_failed">Request failed. Please try again.</string>
+    <string name="reset_email_description">Enter your email and we will send a password-reset link.</string>
+    <string name="reset_email_sent">Reset email sent. Please check your inbox.</string>
+    <string name="send">Send</string>
+    <string name="send_reset_email">Send reset email</string>
+    <string name="valid_email_required">Enter a valid email address.</string>
+    <style name="Theme.EventBoard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/event_primary</item>
+        <item name="colorSecondary">@color/event_secondary</item>
+        <item name="android:colorAccent">@color/event_secondary</item>
+        <item name="android:navigationBarColor">@color/event_cream</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

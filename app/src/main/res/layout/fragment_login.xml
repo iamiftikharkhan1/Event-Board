@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/event_cream"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="44dp" android:text="Welcome back" android:textColor="@color/event_text" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Sign in to discover events happening around you." android:textColor="@color/event_text" android:textSize="15sp" />
+        <com.google.android.material.textfield.TextInputLayout app:hintTextColor="@color/event_text" android:id="@+id/email_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp" android:hint="Email address">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/event_text" android:textColorHint="@color/event_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout app:hintTextColor="@color/event_text" android:id="@+id/password_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Password" app:endIconMode="password_toggle">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/event_text" android:textColorHint="@color/event_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/forgot_password_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:layout_marginTop="10dp" android:padding="4dp" android:text="" android:textColor="@color/event_primary" android:textStyle="bold" />
+        <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/event_error" android:visibility="gone" />
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="12dp" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:textColor="@android:color/white" android:backgroundTint="@color/event_primary" android:id="@+id/login_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Sign in" />
+        <TextView android:id="@+id/create_account_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="20dp" android:padding="8dp" android:text="New here? Create an account" android:textColor="@color/event_primary" android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,80 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+
+    match /users/{userId} {
+      allow read: if signedIn() && request.auth.uid == userId;
+      allow create: if signedIn()
+                    && request.auth.uid == userId
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username is string
+                    && request.resource.data.usernameLowercase is string;
+      allow update: if signedIn()
+                    && request.auth.uid == userId
+                    && request.resource.data.uid == resource.data.uid
+                    && request.resource.data.username == resource.data.username
+                    && request.resource.data.usernameLowercase == resource.data.usernameLowercase;
+      allow delete: if false;
+    }
+
+    // One document per lowercase username prevents duplicate usernames.
+    match /usernames/{username} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn()
+                    && !exists(/databases/$(database)/documents/usernames/$(username))
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username == username;
+      allow update, delete: if false;
+    }
+
+    match /events/{eventId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.username is string
+                    && request.resource.data.eventTitle is string
+                    && request.resource.data.eventTitle.size() >= 2
+                    && request.resource.data.eventTitle.size() <= 60
+                    && request.resource.data.eventTitleLowercase is string
+                    && request.resource.data.eventTitleLowercase.size() <= 60
+                    && request.resource.data.category is string
+                    && request.resource.data.category.size() >= 2
+                    && request.resource.data.category.size() <= 30
+                    && request.resource.data.categoryLowercase is string
+                    && request.resource.data.categoryLowercase.size() <= 30
+                    && request.resource.data.eventDate is string
+                    && request.resource.data.eventDate.size() >= 3
+                    && request.resource.data.eventDate.size() <= 40
+                    && request.resource.data.description is string
+                    && request.resource.data.description.size() >= 10
+                    && request.resource.data.description.size() <= 1024
+                    && request.resource.data.eventImageBase64 is string
+                    && request.resource.data.eventImageBase64.size() <= 500000;
+      allow update: if signedIn()
+                    && resource.data.uid == request.auth.uid
+                    && request.resource.data.uid == resource.data.uid
+                    && request.resource.data.username == resource.data.username
+                    && request.resource.data.eventTitle is string
+                    && request.resource.data.eventTitle.size() >= 2
+                    && request.resource.data.eventTitle.size() <= 60
+                    && request.resource.data.eventTitleLowercase is string
+                    && request.resource.data.eventTitleLowercase.size() <= 60
+                    && request.resource.data.category is string
+                    && request.resource.data.category.size() >= 2
+                    && request.resource.data.category.size() <= 30
+                    && request.resource.data.categoryLowercase is string
+                    && request.resource.data.categoryLowercase.size() <= 30
+                    && request.resource.data.eventDate is string
+                    && request.resource.data.eventDate.size() >= 3
+                    && request.resource.data.eventDate.size() <= 40
+                    && request.resource.data.description is string
+                    && request.resource.data.description.size() >= 10
+                    && request.resource.data.description.size() <= 1024
+                    && request.resource.data.eventImageBase64 is string
+                    && request.resource.data.eventImageBase64.size() <= 500000;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/event_cream">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Share an upcoming event" android:textColor="@color/event_text" android:textSize="23sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Add an image, date, and useful details for attendees." android:textColor="@color/event_text" />
+        <ImageView android:id="@+id/event_image_preview" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginTop="18dp" android:background="@drawable/bg_event_image_placeholder" android:contentDescription="Selected event image" android:padding="32dp" android:scaleType="centerCrop" android:src="@android:drawable/ic_menu_report_image" />
+        <TextView android:id="@+id/event_image_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="One event image is required" android:textColor="@color/event_text" android:textSize="12sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/choose_event_image_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:backgroundTint="@color/event_primary" android:text="Choose event image" android:textColor="@android:color/white" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/event_title_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Event title" app:hintTextColor="@color/event_text">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="60" android:textColor="@color/event_text" android:textColorHint="@color/event_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/category_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Category (e.g. Workshop, Music, Sports)" app:hintTextColor="@color/event_text">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="30" android:textColor="@color/event_text" android:textColorHint="@color/event_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/event_date_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Date and time (e.g. 15 Dec, 5:00 PM)" app:hintTextColor="@color/event_text">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="40" android:textColor="@color/event_text" android:textColorHint="@color/event_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/description_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Event details" app:counterEnabled="true" app:counterMaxLength="1024" app:hintTextColor="@color/event_text">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:inputType="textMultiLine|textCapSentences" android:maxLength="1024" android:minLines="4" android:textColor="@color/event_text" android:textColorHint="@color/event_text" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/event_error" android:visibility="gone" />
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="12dp" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/post_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:backgroundTint="@color/event_primary" android:text="Share event" android:textColor="@android:color/white" />
+    </LinearLayout>
+</ScrollView>

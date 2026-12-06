@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_my_events.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_my_events.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/navigation_mobile_navigation.xml.flat",
+        "source": "com.eventboard.app-main-61:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/menu_drawer_menu.xml.flat",
+        "source": "com.eventboard.app-main-61:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_activity_main.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_login.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_register.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/drawable_bg_event_image_placeholder.xml.flat",
+        "source": "com.eventboard.app-main-61:/drawable/bg_event_image_placeholder.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_feed.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_create_event.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_create_event.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_item_event.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/drawable_bg_header.xml.flat",
+        "source": "com.eventboard.app-main-61:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_fragment_change_password.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/fragment_change_password.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.eventboard.app-main-61:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.eventboard.app-main-61:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.eventboard.app-debug-59:/layout_nav_header.xml.flat",
+        "source": "com.eventboard.app-main-61:/layout/nav_header.xml"
+    }
+]

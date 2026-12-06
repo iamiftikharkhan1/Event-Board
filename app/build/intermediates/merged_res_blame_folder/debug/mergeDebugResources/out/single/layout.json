@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/nav_header.xml",
+        "source": "com.eventboard.app-main-61:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_register.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_my_events.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_my_events.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/activity_main.xml",
+        "source": "com.eventboard.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_login.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_feed.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_change_password.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_change_password.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/fragment_create_event.xml",
+        "source": "com.eventboard.app-main-61:/layout/fragment_create_event.xml"
+    },
+    {
+        "merged": "com.eventboard.app-mergeDebugResources-58:/layout/item_event.xml",
+        "source": "com.eventboard.app-main-61:/layout/item_event.xml"
+    }
+]

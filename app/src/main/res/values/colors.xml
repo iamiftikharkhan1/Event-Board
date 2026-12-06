@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="event_primary">#1565C0</color>
+    <color name="event_primary_dark">#0D47A1</color>
+    <color name="event_secondary">#2196F3</color>
+    <color name="event_cream">#F5F9FF</color>
+    <color name="event_surface">#FFFFFF</color>
+    <color name="event_text">#000000</color>
+    <color name="event_error">#0D47A1</color>
+</resources>
